@@ -7,6 +7,7 @@
   <img alt="Pterodactyl v2" src="https://img.shields.io/badge/Pterodactyl-v2%20(2.0--develop)-0e7490?style=flat-square">
   <img alt="MCP" src="https://img.shields.io/badge/MCP-2025--11--25-8b5cf6?style=flat-square">
   <img alt="PHP 8.3+" src="https://img.shields.io/badge/PHP-8.3%2B-777bb4?style=flat-square&logo=php&logoColor=white">
+  <a href="https://pterodactyl.io/marketplace?product=132971"><img alt="Pterodactyl Marketplace" src="https://img.shields.io/badge/Pterodactyl-Marketplace-0e7490?style=flat-square"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/github/license/jackh54/pterodactyl-panel-mcp?style=flat-square&color=22c55e"></a>
 </p>
 
@@ -59,7 +60,9 @@ Running game servers means a lot of small, careful jobs: *"why did the lobby cra
 > [!IMPORTANT]
 > Panel MCP is an extension for **Pterodactyl Panel v2** (the `2.0-develop` branch and its extension SDK). It does not run on 1.x.
 
-**From a release (recommended).** Download `panel-mcp.pteroext` from the [latest release](https://github.com/jackh54/pterodactyl-panel-mcp/releases/latest), then on the panel host:
+**From the Pterodactyl Marketplace (easiest).** Open [Panel MCP on the marketplace](https://pterodactyl.io/marketplace?product=132971), copy the install command and run it on the panel host. It is free.
+
+**From a release.** Download `panel-mcp.pteroext` from the [latest release](https://github.com/jackh54/pterodactyl-panel-mcp/releases/latest), then on the panel host:
 
 ```bash
 cd /var/www/pterodactyl
